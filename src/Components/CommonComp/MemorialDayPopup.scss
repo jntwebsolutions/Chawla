@@ -1,0 +1,109 @@
+.memorial-popup {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  font-family: var(--Montserrat);
+
+  &__backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.48);
+  }
+
+  &__card {
+    position: relative;
+    width: min(100%, 600px);
+    background: var(--white);
+    background-image: url(../../Assests/Img/MemorialDayPopup.webp);
+    border-radius: 8px;
+    padding: 24px 54px 30px 34px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.22);
+    text-align: center;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  &__close {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    width: 34px;
+    height: 34px;
+    border: none;
+    background: transparent;
+    color: var(--text-desc);
+    font-size: 45px;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  &__logo {
+    display: block;
+    width: 190px;
+    max-width: 70%;
+    margin: 0 auto 22px;
+  }
+
+  h2 {
+    margin: 0 0 14px;
+    color: var(--main-color);
+    font-size: 30px;
+    line-height: 1.2;
+    font-weight: 500;
+  }
+
+  p {
+    margin: 0;
+    color: var(--text-desc);
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  &__button {
+    margin-top: 24px;
+    padding: 12px 22px;
+    border: 1px solid var(--main-color);
+    border-radius: 7px;
+    background: var(--main-color);
+    color: var(--white);
+    font-family: var(--Montserrat);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+
+    &:hover {
+      background: transparent;
+      color: var(--main-color);
+    }
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  .memorial-popup {
+    padding: 18px;
+
+    &__card {
+      padding: 30px 22px 24px;
+    }
+
+    &__logo {
+      width: 165px;
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      font-size: 25px;
+    }
+
+    p {
+      font-size: 15px;
+      line-height: 1.6;
+    }
+  }
+}

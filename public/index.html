@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.webp" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.webp" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+
+    <!-- Prevent Loader Flash (IMPORTANT) -->
+    <script>
+      (function () {
+        if (localStorage.getItem("siteVisited")) {
+          document.documentElement.classList.add("hide-loader-permanently");
+        }
+      })();
+    </script>
+
+    <!-- Google Site Verification -->
+    <meta
+      name="google-site-verification"
+      content="PpJum7o8OXeEBgnMvjQB1wd0gcMZsXaS-bLWzHj-hKY"
+    />
+
+    <!-- Elfsight Google Reviews -->
+    <script
+      src="https://static.elfsight.com/platform/platform.js"
+      async
+    ></script>
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>
+      Naperville Tax Preparation &amp; Accounting, Chawla &amp; Associates, CPA
+    </title>
+
+    <!-- Loader Styles -->
+    <style>
+      #page-loader {
+        position: fixed;
+        inset: 0;
+        background: #ffffff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+        transition:
+          opacity 0.5s ease,
+          visibility 0.5s ease;
+      }
+
+      #page-loader img {
+        width: 20%;
+        animation: zoom 1.5s ease-in-out infinite alternate;
+      }
+
+      @keyframes zoom {
+        from {
+          transform: scale(1);
+        }
+        to {
+          transform: scale(1.1);
+        }
+      }
+
+      .hide-loader {
+        opacity: 0;
+        visibility: hidden;
+      }
+
+      /* Hide loader instantly if already visited */
+      .hide-loader-permanently #page-loader {
+        display: none !important;
+      }
+    </style>
+  </head>
+
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+
+    <!-- One-Time Image Loader -->
+    <div id="page-loader">
+      <img src="Chwla-logo1.png" alt="Loading..." />
+    </div>
+
+    <!-- React Root -->
+    <div id="root"></div>
+
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-E1YNBSJHLM"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-E1YNBSJHLM");
+    </script>
+
+    <!-- Fonts Loaded -->
+    <script>
+      document.fonts.ready.then(() => {
+        document.body.classList.add("fonts-loaded");
+      });
+    </script>
+
+    <!-- One-Time Loader Script -->
+    <script>
+      window.addEventListener("load", function () {
+        const loader = document.getElementById("page-loader");
+
+        if (!localStorage.getItem("siteVisited")) {
+          setTimeout(() => {
+            loader.classList.add("hide-loader");
+            localStorage.setItem("siteVisited", "true");
+          }, 2000);
+        }
+      });
+    </script>
+  </body>
+</html>
