@@ -80,12 +80,23 @@
     }
 
     .icon-box {
+<<<<<<< HEAD
       background: linear-gradient(90deg,
           rgb(0, 79, 89) 0%,
           rgba(0, 79, 89, 0.22) 100%);
       padding: 40px 25px;
       border-radius: 12px;
       height: 280px;
+=======
+      background: linear-gradient(
+        90deg,
+        rgb(0, 79, 89) 0%,
+        rgba(0, 79, 89, 0.22) 100%
+      );
+      padding: 40px 25px;
+      border-radius: 12px;
+      height: 330px;
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
       position: relative;
 
       h4 {
@@ -184,9 +195,17 @@
     padding: 90px 80px;
 
     .row {
+<<<<<<< HEAD
       background: linear-gradient(90deg,
           rgb(236, 242, 243) 0%,
           rgb(250, 252, 252) 100%);
+=======
+      background: linear-gradient(
+        90deg,
+        rgb(236, 242, 243) 0%,
+        rgb(250, 252, 252) 100%
+      );
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
       padding: 0px;
 
       .text {
@@ -229,16 +248,24 @@
         padding: 30px;
         border-radius: 10px;
         margin-bottom: 20px;
+<<<<<<< HEAD
 
+=======
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
         a {
           background: transparent;
           font-weight: 400;
           color: #fff;
         }
+<<<<<<< HEAD
 
         .text {
           padding-left: 0;
 
+=======
+        .text {
+          padding-left: 0;
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
           p {
             color: var(--white);
           }
@@ -352,7 +379,10 @@
     }
 
     #community-work {
+<<<<<<< HEAD
 
+=======
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
       .top-middle-head,
       .all-icon-box {
         padding-left: 0;
@@ -479,4 +509,8 @@
       }
     }
   }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf

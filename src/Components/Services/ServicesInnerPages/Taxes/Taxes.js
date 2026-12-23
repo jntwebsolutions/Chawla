@@ -9,6 +9,10 @@ import ContactForm from "../../../CommonComp/ContactForm";
 import Map from "../../../CommonComp/Map";
 import { LuArrowUpRight } from "react-icons/lu";
 import { IoCheckmarkSharp } from "react-icons/io5";
+<<<<<<< HEAD
+=======
+import TaxesInnerBanner from "../../../../Assests/Img/taxes-inner-banner.webp";
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
 import WhyChooseUs from "../../../../Assests/Img/Taxes-Choose-Us.webp";
 import beforeabouthead from "../../../../Assests/Img/boxesline.webp";
 import ScheduleConsultation from "../../../../Assests/Img/Schedule a Consultation.webp";

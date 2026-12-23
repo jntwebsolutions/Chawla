@@ -18,7 +18,11 @@ import quote from "../../Assests/Img/quote.webp";
 import Ourlegacyinitiative from "../../Assests/Img/Our-legacy-initiative.webp";
 import PunjabAgriculturalRejuvenationInitiative from "../../Assests/Img/Punjab Agricultural Rejuvenation Initiative.webp";
 import DheeanPukardian from "../../Assests/Img/Dheean-Pukardian.webp";
+<<<<<<< HEAD
 import TylermanFilmFestival from "../../Assests/Img/tylerman.webp";
+=======
+import TylermanFilmFestival from "../../Assests/Img/Tylerman-Film-festival.webp";
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
 import UnityPartnership from "../../Assests/Img/Unity-Partnership.webp";
 import bettereveryday from "../../Assests/Img/communityImg3.webp";
 import QuadCountyAfricanAmericanChamberofCommerce from "../../Assests/Img/Quad-County-African-American-Chamber-of-Commerce.webp";
@@ -33,7 +37,11 @@ import logo5 from "../../Assests/Img/logo5.webp";
 import logo6 from "../../Assests/Img/logo6.webp";
 import together from "../../Assests/Img/together.webp";
 import CitizensAppreciatePubliceSafety from "../../Assests/Img/Citizens-Appreciate-Publice-Safety.webp";
+<<<<<<< HEAD
 import Ajilla from "../../Assests/Img/Ajilla.webp";
+=======
+import ObamaLegacyInitiative from "../../Assests/Img/Obama-Legacy-Initiative.webp";
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
 import ForBestCommunitywork from "../../Assests/Img/For-Best-Community-work.jpg";
 import ThirdBanner from "../../Assests/Img/third-banner.jpg";
 const Community = () => {
@@ -145,9 +153,15 @@ const Community = () => {
               Community health is the foundation of unity and growth. At Chawla
               & Associates, we deeply value the power of building each other up
               to nurture a thriving and healthy community. To date, our firm has
+<<<<<<< HEAD
               proudly contributed over $400,000+ to support charitable
               organizations both locally and globally. We have also given over
               4,500+ Hours to service organizations and not for profit. This
+=======
+              proudly contributed over $500,000 to support charitable
+              organizations both locally and globally. We have also given over
+              3,500 hours to service organizations and not for profit. This
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
               furthers our commitment to creating a meaningful and lasting
               impact in the community.
             </p>
@@ -288,7 +302,11 @@ const Community = () => {
                   <h4>College of DuPage Foundation</h4>
                   <p>
                     Roger serves on the College of DuPage audit committee and
+<<<<<<< HEAD
                     makes significant contributions to The College of DuPage
+=======
+                    makes significant contibutions to The College of DuPage
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
                     Foundation. The foundation is a non-profit that raises funds
                     to expand educational and cultural opportunities for
                     students by providing scholarships, supporting innovative
@@ -313,7 +331,11 @@ const Community = () => {
                 While we may not be able to impact the change we want directly,
                 we can partner and support organizations that have the expertise
                 and resources to do so. Here are some of the initiatives we are
+<<<<<<< HEAD
                 proud to be a part of:
+=======
+                proud to be a part of :-
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
               </p>
               <div className="tabs">
                 {/* Sidebar Tabs */}
@@ -489,7 +511,11 @@ const Community = () => {
                   <SwiperSlide>
                     <div className="awards-box">
                       <img
+<<<<<<< HEAD
                         src={Ajilla}
+=======
+                        src={ObamaLegacyInitiative}
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
                         alt="Champion of Change presented by the Ajilla
                         Foundation"
                         title="Champion of Change presented by the Ajilla
@@ -546,7 +572,11 @@ const Community = () => {
                         Presented during the United Nations World Day Against
                         Trafficking of Persons, Chawla & Associates CPAs is
                         honored to be recognized for our unwavering commitment
+<<<<<<< HEAD
                         to combating human trafficking.
+=======
+                        to combating human trafficking
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
                       </p>
                     </div>
                   </SwiperSlide>
@@ -562,7 +592,11 @@ const Community = () => {
           <div className="container-fluid">
             <div className="row">
               <h3 class="sub-head p-xs-0">/ Gallery </h3>
+<<<<<<< HEAD
               <h2 class="main-head p-xs-0">making lives better every day</h2>
+=======
+              <h2 class="main-head p-xs-0">making lives better everyday</h2>
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
               <p className="text-desc">
                 In our busy lives, it is easy to feel disconnected from the
                 people around us. At Chawla & Associates CPAs, we remain deeply
@@ -615,43 +649,64 @@ const Community = () => {
                 <div className="Partnerships-box">
                   <img src={logo1} alt="logo1" title="logo1" />
                 </div>
+<<<<<<< HEAD
                 <div className="website-name">
                   Sikh Sangat's Seva Foundation
                 </div>
+=======
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
               </div>
               <div className="col-lg-2 col-md-4 col-sm-4 col-6">
                 <div className="Partnerships-box">
                   <img src={logo2} alt="logo2" title="logo2" />
+<<<<<<< HEAD
                 </div>{" "}
                 <div className="website-name">Dheean Pukardian</div>
+=======
+                </div>
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
               </div>
               <div className="col-lg-2 col-md-4 col-sm-4 col-6">
                 <div className="Partnerships-box">
                   <img src={logo3} alt="logo3" title="logo3" />
+<<<<<<< HEAD
                 </div>{" "}
                 <div className="website-name">OLI Gardens</div>
+=======
+                </div>
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
               </div>
               <div className="col-lg-2 col-md-4 col-sm-4 col-6">
                 <div className="Partnerships-box">
                   <img src={logo4} alt="logo4" title="logo4" />
+<<<<<<< HEAD
                 </div>{" "}
                 <div className="website-name">PAGRI</div>
+=======
+                </div>
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
               </div>
               <div className="col-lg-2 col-md-4 col-sm-4 col-6">
                 <div className="Partnerships-box">
                   <img src={logo5} alt="logo5" title="logo5" />
                 </div>
+<<<<<<< HEAD
                 <div className="website-name">
                   Tylerman Social Awareness Film Fest
                 </div>
+=======
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
               </div>
               <div className="col-lg-2 col-md-4 col-sm-4 col-6">
                 <div className="Partnerships-box">
                   <img src={logo6} alt="logo6" title="logo6" />
                 </div>
+<<<<<<< HEAD
                 <div className="website-name">
                   Alumni Scholarship Golf Classic
                 </div>
+=======
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
               </div>
             </div>
           </div>

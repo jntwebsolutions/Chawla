@@ -141,7 +141,11 @@ const WorkWithUs = () => {
               </div>
               <div className="row why-us-boxes remove-spacing">
                 {jobListings.map((job, index) => (
+<<<<<<< HEAD
                   <div className="col-md-6 col-lg-4 p-xs-0" key={index}>
+=======
+                  <div className="col-md-6 col-lg-3 p-xs-0" key={index}>
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
                     <div className="icon-box">
                       <h4>{job.title}</h4>
                       <p>{job.description}</p>

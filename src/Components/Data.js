@@ -190,7 +190,11 @@ export const teamData = [
   {
     id: 6,
     imgSrc: [Robert],
+<<<<<<< HEAD
     name: "Robert (Bob)",
+=======
+    name: "Robert",
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
     position: "Financial Accountant",
     description:
       "Brings experience in financial accounting and business management, providing consultative support to clients during complex operational transitions.",
@@ -235,9 +239,15 @@ export const teamData = [
     id: 11,
     imgSrc: [Emma],
     name: "Emma",
+<<<<<<< HEAD
     position: "Chartered Accountant (ACA)",
     description:
       "She is an experienced and meticulous accountant and auditing expert. ",
+=======
+    position: "Technology Leader",
+    description:
+      "Anil has great experience as a technology leader in staff development and complex program management. ",
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
   },
   {
     id: 12,
@@ -253,31 +263,51 @@ export const teamMembers = [
     name: "Roger Chawla",
     role: "CPA & Founder",
     img: RogerChawla,
+<<<<<<< HEAD
     desc: "Roger is the driving force behind Chawla & Associates. He cares deeply about the success of his clients and is closely involved in helping them achieve their goals across every aspect of the firm. As a lifelong Illinois resident, he works extensively with individuals and businesses in the local community, focusing on tax preparation and business advisory. Roger is committed to making high-quality CFO and financial consulting services more accessible and practical for growing businesses. Outside of work, he is a devoted husband, father, and active member of his community who enjoys spending time in nature.",
+=======
+    desc: "Roger is the heart and soul of Chawla & Associates. He is passionate about success for each of his clients and has the vigor to work toward it...",
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
   },
   {
     name: "Melody",
     role: "Accountant and Tax Preparer",
     img: Melody,
+<<<<<<< HEAD
     desc: "Melody holds over six years of experience in accounting and financial management. With an MBA in Accounting, she specializes in tax preparation, financial reporting, budgeting, and forecasting. Dedicated to helping her clients in tax and financial matters, she is passionate about delivering personalized solutions. Outside of work, she enjoys family time, outdoor adventures, and community involvement.",
+=======
+    desc: "Melody holds over six years of experience in accounting and financial management...",
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
   },
   {
     name: "Greg",
     role: "CPA",
     img: Greg,
+<<<<<<< HEAD
     desc: "Greg carries with him audit and accounting experience from PriceWaterhouseCoopers and international financial reporting. His additional expertise in cost-reduction techniques and supplier negotiation makes him an asset. He holds a bachelor's degree in accounting from the University of Cincinnati. Outside of work, he enjoys traveling with his family to warmer destinations, Aruba being their favorite getaway.",
+=======
+    desc: "Greg carries with him audit and accounting experience from PriceWaterhouseCoopers...",
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
   },
   {
     name: "Rebecca",
     role: "Office Manager",
     img: Rebecca,
+<<<<<<< HEAD
     desc: "Rebecca brings years of experience in office administration and client service, along with a strong commitment to excellence and organization. With a background in operations coordination, team support, and process management, she ensures the office runs smoothly while delivering a polished, client-focused experience. Rebecca is known to pair her professional expertise with a dedication to continuous growth and community involvement, always striving to elevate both the team and the clients she serves.",
+=======
+    desc: "Rebecca brings years of experience in office administration and client service...",
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
   },
   {
     name: "Hannah",
     role: "Administration and Tax",
     img: Hanna,
+<<<<<<< HEAD
     desc: "At Chawla & Associates, Hannah is mostly involved in administration, tax preparation, and automation projects. She is a graduate from the University of Illinois at Chicago and is currently on the road to earning her Enrolled Agent (EA) status. Additionally, Hannah is involved in her family's local honey business. Apart from this, for her love of adventure, she enjoys traveling, volunteering, and hiking in her spare time.",
+=======
+    desc: "At Chawla & Associates, Hanna is mostly involved in administration, tax preparation, and automation projects...",
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
   },
   {
     name: "Robert (Bob)",
@@ -289,7 +319,11 @@ export const teamMembers = [
     name: "Pankaj",
     role: "Accounting and Finance Professional",
     img: Pankaj,
+<<<<<<< HEAD
     desc: "Pankaj Vagadia, a seasoned accounting and finance professional with over 40 years of experience, has worked across accounting firms, financial institutions, and the hospitality industry. His expertise spans payroll management, financial reporting, bank reconciliations, and profitability analysis, ensuring businesses maintain financial accuracy and efficiency. Apart from work, he enjoys yoga and long walks, embracing a balanced lifestyle.",
+=======
+    desc: "Pankaj Vagadia, a seasoned accounting and finance professional with over 40 years of experience...",
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
   },
   {
     name: "Rajan",
@@ -304,22 +338,37 @@ export const teamMembers = [
     desc: "Donald plays an important role in supporting the financial operations at Chawla & Associates. With a focus on financial reporting, analysis, and operational efficiency, he contributes to maintaining strong financial systems within the firm. His work helps ensure that clients receive reliable insights and financial clarity, enabling informed decisions and better business outcomes.",
   },
   {
+<<<<<<< HEAD
     name: "Nicholas",
     role: "Operations Manager",
     img: Nicholas,
     desc: "Nicholas Gerger brings extensive experience in operations management and business administration, along with a strong commitment to efficiency and team success. With a background in process optimization, client service coordination, and organizational leadership, he ensures smooth day-to-day operations while maintaining a client-focused approach. Nicholas combines his professional expertise with a dedication to continuous improvement and community engagement, always working to drive meaningful results.",
+=======
+    name: "Nicholas Gerger",
+    role: "Operations Manager",
+    img: Nicholas,
+    desc: "Nicholas Gerger brings extensive experience in operations management and business administration...",
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
   },
   {
     name: "Emma",
     role: "Chartered Accountant (ACA)",
     img: Emma,
+<<<<<<< HEAD
     desc: "Emma, a Chartered Accountant (ACA) from Ireland, brings a wealth of expertise in accounting, finance, and audit to Chawla & Associates. With experience in both investment finance and audit practices in Dublin, she offers a well-rounded perspective on financial strategy and compliance. Since joining in 2024, Emma has been dedicated to helping businesses get through complex financial spaces with precision.",
+=======
+    desc: "Emma, a Chartered Accountant (ACA) from Ireland, brings a wealth of expertise in accounting, finance, and audit...",
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
   },
   {
     name: "Anil",
     role: "Technology Leader",
     img: Anil,
+<<<<<<< HEAD
     desc: "Anil has great experience as a technology leader in staff development and complex program management. He has worked in various industries like telecom, software, and public safety. He used to lead analytics, IT, operations, and R&D teams. Anil's forte is in building performance-oriented teams and maintaining good relations with clients. Having such expertise, he is a great consultant with the best bits of advice possible for his clients.",
+=======
+    desc: "Anil has great experience as a technology leader in staff development and complex program management...",
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
   },
 ];
 // home page data
@@ -535,7 +584,11 @@ export const accountingSolutionsData = [
         <b>accounting firm in Naperville</b> manages transactions, accounts, and
         reconciliations. Whether you’re a small business or a growing
         enterprise, we help you maintain error-free records and IRS compliance
+<<<<<<< HEAD
         while saving time and reducing stress.
+=======
+        while saving time and reducing stress
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
       </>
     ),
 
@@ -746,7 +799,11 @@ export const IndustriessectorsData = [
         from managing payroll and inventory costs to navigating complex tax
         regulations and equipment investments. At Chawla & Associates, our
         experienced CPAs provide tailored accounting, tax planning, and advisory
+<<<<<<< HEAD
         services specifically designed for veterinarians in Naperville, IL. We
+=======
+        services specifically designed for veterinarians in Naperville, IL.We
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
         help solo practitioners and multi-location clinics streamline
         bookkeeping, optimize cash flow, maximize deductions, and plan for
         long-term growth.
@@ -830,7 +887,11 @@ export const IndustriessectorsData = [
     description: (
       <>
         Lawyers, architects, engineers, and other service professionals rely on
+<<<<<<< HEAD
         our <b>CPA firm in Naperville</b> for expert financial counseling. To
+=======
+        our <b>CPA firm in Naperville</b> for expert financial counselling. To
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
         help you maximize deductions and reduce obligations, we offer tax
         planning, bookkeeping, and compliance services. We simplify your
         financial operations, whether you're handling client retainers or
@@ -892,12 +953,21 @@ export const jobListings = [
       "The Senior Tax Accountant will prepare and review multiple tax projects in order to provide quality tax services and deliverables for our clients.",
     link: "/contact/careers/senior-tax-accountant",
   },
+<<<<<<< HEAD
   // {
   //   title: "Audit Associate",
   //   description:
   //     "At Chawla and Associates CPAs, our Audit Associates play a key role in delivering high-quality audit services while maintaining the highest standards of integrity, objectivity, and professional skepticism. ",
   //   link: "/contact/careers/audit-associate",
   // },
+=======
+  {
+    title: "Audit Associate",
+    description:
+      "At Chawla and Associates CPAs, our Audit Associates play a key role in delivering high-quality audit services while maintaining the highest standards of integrity, objectivity, and professional skepticism. ",
+    link: "/contact/careers/audit-associate",
+  },
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
   {
     title: "Bookkeeping Specialist",
     description:

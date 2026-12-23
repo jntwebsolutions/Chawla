@@ -16,7 +16,11 @@ const Footer = () => {
               <a href="https://maps.app.goo.gl/EEmaF67MyCAkoT2V7" target="_blank">
                 <p>2752 Forgue Dr, Suite 100-B, Naperville, IL 60564</p>
               </a>
+<<<<<<< HEAD
               <a href="tel:(630) 922- 8600">(630) 922-8600</a>
+=======
+              <a href="tel:(630) 922- 8600">(630) 922- 8600</a>
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
             </div>
             <div className="col-lg-9 col-md-12 col-sm-12 footer-links">
               <div className="first-col">
@@ -88,7 +92,11 @@ const Footer = () => {
                   get in touch <MdArrowOutward />
               </Link>
             </div>
+<<<<<<< HEAD
             <p className="copyright">© Copyright Chawla & Associates CPAs</p>
+=======
+            <p className="copyright">© Copyright Chawla & Associates</p>
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
           </div>
         </div>
       </footer>

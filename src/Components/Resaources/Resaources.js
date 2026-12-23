@@ -820,7 +820,13 @@ const Resaources = () => {
         {/* logo slider start */}
         <section id="logo-slider" className="mobile-spacing tablet-spacing">
           <div className="container-fluid p-xs-0">
+<<<<<<< HEAD
             <p className="trusted">Powered by industry-leading tools</p>
+=======
+            <p className="trusted">
+              Trusted by Business and Individuals around the world
+            </p>
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
             <Swiper
               slidesPerView={4}
               spaceBetween={30}
@@ -917,7 +923,11 @@ const Resaources = () => {
                   achieve their business growth objectives. As strategic
                   business partners, we uniquely specialize in FBAR reporting,
                   use state-of-the-art cloud-based software and employ a
+<<<<<<< HEAD
                   certified team as well as an IRS specialist.
+=======
+                  certified team as well as an IRS specialists.
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
                 </p>
               </span>
             </div>
@@ -988,7 +998,11 @@ const Resaources = () => {
           <div className="container-fluid">
             <div className="row">
               <div className="top-middle-head">
+<<<<<<< HEAD
                 <h3 className="sub-head">/ Tax Calendar</h3>
+=======
+                <h3 className="sub-head">/ Tax Calender</h3>
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
                 <h2 className="main-head">Important dates</h2>
               </div>
             </div>

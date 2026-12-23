@@ -4,12 +4,18 @@ import "../node_modules/bootstrap/dist/css/bootstrap.min.css";
 import "jquery/dist/jquery.min.js";
 import "../node_modules/bootstrap/dist/js/bootstrap.min.js";
 import AllRoutes from "./AllRoutes.js";
+<<<<<<< HEAD
 import MemorialDayPopup from "./Components/CommonComp/MemorialDayPopup.js";
+=======
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
 function App() {
   return (
     <>
       <AllRoutes />
+<<<<<<< HEAD
       <MemorialDayPopup />
+=======
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
     </>
   );
 }

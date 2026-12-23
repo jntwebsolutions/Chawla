@@ -46,7 +46,11 @@ import firsthomebanner from "../../Assests/Img/first-home-banner.webp";
 import secondhomebanner from "../../Assests/Img/second-home-banner.png";
 import thirdbannerhome from "../../Assests/Img/third-banner.jpg";
 import PunjabAgricultural from "../../Assests/Img/Punjab Agricultural Rejuvenation Initiative.webp";
+<<<<<<< HEAD
 import communityImage4 from "../../Assests/Img/communityImg2.webp";
+=======
+import communityImage4 from "../../Assests/Img/community-image4.webp";
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
 import communityImage5 from "../../Assests/Img/community-image5.jpg";
 import communityImage6 from "../../Assests/Img/communityImage6.webp";
 // Import logos
@@ -67,9 +71,13 @@ const Home = () => {
   return (
     <>
       <Helmet>
+<<<<<<< HEAD
         <title>
           Chawla CPA | Trusted Tax & Accounting Experts in Naperville
         </title>
+=======
+        <title>Chawla CPA | Trusted Tax & Accounting Experts in Naperville</title>
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
         <meta
           name="description"
           content="Chawla & Associates is the best CPA in Naperville offering tailored tax preparation, accounting and strategic consulting services to individuals and businesses."
@@ -208,8 +216,13 @@ const Home = () => {
                     </div>
                     <div className="team-section">
                       <img src={allteam} alt="allteam" title="allteam" />
+<<<<<<< HEAD
                       <h2>50 states</h2>
                       <p>Licensed to operate</p>
+=======
+                      <h2>50</h2>
+                      <p> Service to all states</p>
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
                     </div>
                   </div>
                 </div>
@@ -321,8 +334,15 @@ const Home = () => {
                       title="Client Retention & Satisfaction Rate"
                       loading="lazy"
                     ></img>
+<<<<<<< HEAD
                     <p className="experience-heading">Reviews at 4.90</p>
                     <p className="number">182</p>
+=======
+                    <p className="experience-heading">
+                      Reviews with 4.9/5 stars
+                    </p>
+                    <p className="number">170+</p>
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
                   </span>
                   <span className="right-text">
                     <p>
@@ -401,8 +421,13 @@ const Home = () => {
                     index === 0
                       ? "Professionals-first-box"
                       : index === 1
+<<<<<<< HEAD
                         ? "Professionals-second-box"
                         : "Professionals-third-box"
+=======
+                      ? "Professionals-second-box"
+                      : "Professionals-third-box"
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
                   }`}
                 >
                   <div className="image-box">
@@ -455,12 +480,21 @@ const Home = () => {
                 </h2>
                 <h4>We plan for your success.</h4>
                 <p className="text-desc">
+<<<<<<< HEAD
                   30+ years we have been one of the top-rated CPA firms in
                   Naperville and surrounding suburbs, offering both individuals
                   and businesses professional tax advisory. With proactive
                   advice and solutions, we take pride in partnering with
                   growth-oriented clients. We aim to positively influence your
                   financial journey by adhering to our core principles of
+=======
+                  For more than 25 years, we have been one of the top-rated CPA
+                  firms in Naperville and surrounding suburbs, offering both
+                  individuals and businesses professional tax advisory. With
+                  proactive advice and solutions, we take pride in partnering
+                  with growth-oriented clients. We aim to positively influence
+                  your financial journey by adhering to our core principles of
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
                   ethics, inclusivity, and meaningful partnerships.
                 </p>
                 <ul className="check-list">
@@ -575,7 +609,11 @@ const Home = () => {
                     </a>
                     <p>
                       Honoring our fallen heroes and first responders by
+<<<<<<< HEAD
                       memorializing living organic gardens.
+=======
+                      memorizing living organic gardens.
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
                     </p>
                   </span>
                 </div>
@@ -775,9 +813,15 @@ const Home = () => {
               </div>
               <div className="col-sm-4 col-md-12 col-lg-8 main p-xs-0 padding-md-0">
                 <p>
+<<<<<<< HEAD
                   We are more than just accountants - we are strategic partners
                   in your tax planning and growth. At Chawla & Associates, we
                   are strategic partners in your tax planning and growth. We are
+=======
+                  We are more than just accountants - we are strategic partners in
+                  your tax planning and growth. At Chawla & Associates, we are
+                  strategic partners in your tax planning and growth. We are
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
                   among the best CPA firms in Naperville, IL, providing
                   unmatched experience, creative solutions, and personalized
                   attention to help you deal with any tax dilemma easily.
@@ -832,8 +876,13 @@ const Home = () => {
                 </h2>
                 <p className="text-desc">
                   Stop stressing over taxes, accounting, and financial
+<<<<<<< HEAD
                   complexities - let the experts handle it. Keep your finances
                   on track. Get ahead this tax season!
+=======
+                  complexities - let the experts handle it. Keep your finances on
+                  track. Get ahead this tax season!
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
                 </p>
                 <Link to="/contact" className="bg-remove-btn-svg">
                   Book a Consultation

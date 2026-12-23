@@ -43,15 +43,26 @@ const Services = () => {
               <div className="col-lg-5 col-md-12 Professionals-text">
                 <span className="text">
                   <h3 className="sub-head">/ Tax Services</h3>
+<<<<<<< HEAD
                   <h2 className="main-head">Tax Preparation</h2>
+=======
+                  <h2 className="main-head">Taxes Preparation</h2>
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
                 </span>
               </div>
               <div className="col-lg-7 col-md-12 Professionals-text-desc remove-spacing">
                 <p className="text-desc">
+<<<<<<< HEAD
                   Our tax services in Naperville help individuals and businesses
                   file taxes accurately while maximizing available benefits.
                   With a practical, detail-focused approach, we make it easier
                   for you to stay compliant.
+=======
+                  Our proficient <b>tax services in Naperville</b> make sure
+                  that people and companies file their taxes correctly and get
+                  the most out of their benefits. Our proven tax solutions will
+                  help you stay in line and stress-free.
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
                 </p>
               </div>
             </div>
@@ -374,8 +385,13 @@ const Services = () => {
                 <p className="text-desc">
                   Grab adept accounting, tax, and advisory services customized
                   to your demands that will help you stay ahead of the market.
+<<<<<<< HEAD
                   Contact us right away to discuss how we can help you achieve
                   your financial goals.
+=======
+                  Contact us right away to discuss how we can help you with your
+                  money!
+>>>>>>> f23f1b833eabb051add0bfba5327e6f3268abaaf
                 </p>
                 <Link className="bg-remove-btn-svg" to="/contact">
                   Get a Quote
